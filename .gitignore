@@ -1,0 +1,13 @@
+# Apps Script / clasp 関連
+.clasp.json
+.claspignore
+
+# OS・エディタ
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 一時ファイル
+*.tmp
+*.log
